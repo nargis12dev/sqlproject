@@ -1,3 +1,4 @@
+#sql code
 #CREATE DATABASE CrimeRecordDB;
 GO
 USE CrimeRecordDB;
